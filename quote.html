@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Rig Ventures Limited | Make Enquiry</title>
+  <link rel="icon" type="image/png" href="public/images/primelogo.png">
+  <link rel="stylesheet" href="css/global.css">
+  <style>
+    /* Inner Page Hero */
+    .page-hero {
+      height: 40vh;
+      min-height: 300px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--color-white);
+      padding-top: 80px;
+      background-image: url('./public/images/contactb.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .page-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: var(--color-accent);
+    }
+
+    /* Contact Section */
+    .contact-section {
+      padding: var(--spacing-xl) 0;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+    }
+
+    .contact-info {
+      background: var(--color-white);
+      padding: 3rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+
+    .contact-info h2 {
+      color: var(--color-primary);
+      margin-bottom: 2rem;
+      font-size: 1.8rem;
+    }
+
+    .info-block {
+      margin-bottom: 2rem;
+    }
+
+    .info-block h3 {
+      font-size: 1.1rem;
+      color: var(--color-secondary-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .info-block p {
+      color: var(--color-text-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .map-container {
+      width: 100%;
+      height: 250px;
+      background-color: var(--color-bg-alt);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-top: 2rem;
+    }
+
+    /* Form Styles */
+    .contact-form {
+      background: var(--color-white);
+      padding: 3rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      border-top: 5px solid var(--color-accent);
+    }
+
+    .contact-form h2 {
+      color: var(--color-primary);
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+    }
+
+    .contact-form p {
+      color: var(--color-text-muted);
+      margin-bottom: 2rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--color-text-main);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border: 1px solid #ccc;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-main);
+      font-size: 1rem;
+      transition: border-color var(--transition-fast);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--color-secondary);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .file-upload {
+      border: 2px dashed #ccc;
+      padding: 2rem;
+      text-align: center;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: border-color var(--transition-fast);
+      color: var(--color-text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .file-upload:hover {
+      border-color: var(--color-secondary);
+    }
+
+    @media (max-width: 992px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .contact-info, .contact-form { padding: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header class="global-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" style="display: flex; align-items: center;">
+        <img src="public/images/primelogo.png" alt="Prime Rig Ventures Logo" style="height: 50px; width: auto; max-width: 200px; object-fit: contain;">
+      </a>
+      <div class="mobile-toggle" id="mobileToggle">
+        <span></span><span></span><span></span>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">Who We Are</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="services.html" class="nav-link">Our Services</a>
+            <div class="mega-menu">
+              <!-- Mega Menu -->
+              <div class="mega-column">
+                <h4 class="mega-title">Energy & Petroleum</h4>
+                <ul class="mega-links">
+                  <li><a href="services.html#upstream">Onshore & Offshore Exploration</a></li>
+                  <li><a href="services.html#refinery">Refinery Maintenance & Repairs</a></li>
+                  <li><a href="services.html#tools">Oil Field Tool Installation</a></li>
+                  <li><a href="services.html#marine">Marine Asset Leasing</a></li>
+                </ul>
+              </div>
+              <div class="mega-column">
+                <h4 class="mega-title">Downstream & Fuel</h4>
+                <ul class="mega-links">
+                  <li><a href="services.html#bulk">Bulk Petroleum Supply</a></li>
+                  <li><a href="services.html#biofuel">Bio-Fuel Distribution</a></li>
+                  <li><a href="services.html#retail">Retail Filling Stations</a></li>
+                  <li><a href="services.html#nnpc">NNPC Distribution Agent</a></li>
+                </ul>
+              </div>
+              <div class="mega-column">
+                <h4 class="mega-title">Telecom & Broadcast</h4>
+                <ul class="mega-links">
+                  <li><a href="services.html#turnkey">Turnkey Network Deployment</a></li>
+                  <li><a href="services.html#satellite">Satellite & Communication Systems</a></li>
+                  <li><a href="services.html#media">Media & Broadcast Engineering</a></li>
+                  <li><a href="services.html#hardware">Industrial Communication Hardware</a></li>
+                </ul>
+              </div>
+              <div class="mega-column">
+                <h4 class="mega-title">Global Procurement</h4>
+                <ul class="mega-links">
+                  <li><a href="services.html#import">Import-Export Logistics</a></li>
+                  <li><a href="services.html#manufacturer">Manufacturer Representation</a></li>
+                  <li><a href="services.html#merchant">General Merchant Services</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="catalog.html" class="nav-link">Equipment Catalog</a></li>
+          <li class="nav-item"><a href="hseq.html" class="nav-link">HSEQ</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link" style="color: var(--color-accent);">Contact Us</a></li>
+          <li class="nav-item"><a href="quote.html" class="btn btn-primary">Make Enquiry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="page-hero">
+    <div class="container page-hero-content fade-up">
+      <h1>Make Enquiry</h1>
+      <p style="font-size: 1.2rem;">Fill out the form below to submit an enquiry.</p>
+    </div>
+  </section>
+
+  <!-- Contact Layout -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Left Column: Info -->
+        <div class="contact-info fade-up">
+          <h2>Corporate Contact Points</h2>
+          
+          <div class="info-block">
+            <h3>Registered Office</h3>
+            <p>12 Oba Market Road,</p>
+            <p>Benin City, Edo State, Nigeria</p>
+          </div>
+
+          <div class="info-block">
+            <h3>Direct Phone Desk</h3>
+            <p><strong>Upstream & Energy:</strong> +234 803 408 1759</p>
+          </div>
+
+          <div class="info-block">
+            <h3>Corporate Email</h3>
+            <p><a href="mailto:info@primerigventures.com">info@primerigventures.com</a></p>
+          </div>
+
+          <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.450601267512!2d5.617749373502832!3d6.3356298253211065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1040d30a11bd718b%3A0xa4cf45d6abd91453!2s12%20Oba%20Market%20Rd%2C%20Use%2C%20Benin%20City%20300102%2C%20Edo%2C%20Nigeria!5e0!3m2!1sen!2sus!4v1781508361680!5m2!1sen!2sus"
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Right Column: Form -->
+        <div class="contact-form fade-up" id="rfq-form" style="transition-delay: 0.2s;">
+          <h2>Enquiry Form</h2>
+          <p>Submit your enquiry or request technical specifications.</p>
+          
+          <form onsubmit="event.preventDefault(); alert('RFQ Submitted Successfully!');">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" class="form-control" required placeholder="John Doe">
+            </div>
+
+            <div class="form-group">
+              <label for="companyName">Company Name</label>
+              <input type="text" id="companyName" class="form-control" required placeholder="XYZ Corporation">
+            </div>
+
+            <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="form-control" required placeholder="john@xyz.com">
+              </div>
+              <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" class="form-control" required placeholder="+234...">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="department">Department / Service Area</label>
+              <select id="department" class="form-control" required>
+                <option value="">[ Select Department... ]</option>
+                <option value="oilfield">Oilfield Engineering & Refinery Repairs</option>
+                <option value="petroleum">Bulk Petroleum Procurement & Filling Stations</option>
+                <option value="telecom">Telecommunications & Satellite Deployment</option>
+                <option value="procurement">Equipment Procurement & General Contracts</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project Description / Specifications</label>
+              <textarea id="message" class="form-control" required placeholder="Describe your project or required equipment specifications..."></textarea>
+            </div>
+
+            <div class="file-upload" onclick="document.getElementById('fileInput').click()">
+              <p>Drag & Drop Your RFQ/Technical Document (PDF, Word) here or <strong>Browse</strong></p>
+              <input type="file" id="fileInput" style="display: none;" accept=".pdf,.doc,.docx">
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enquiry</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="global-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="public/images/primelogo.png" alt="Prime Rig Ventures Logo" style="height: 60px; width: auto; margin-bottom: 1rem; max-width: 250px; object-fit: contain;">
+          <p>Integrated Infrastructure Solutions driving growth across West Africa.</p>
+          <div class="social-links" style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+            <a href="#" style="color: var(--color-white); opacity: 0.7; transition: opacity var(--transition-fast), color var(--transition-fast); font-size: 1.2rem;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.325v21.351C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.597 1.323-1.324V1.325C24 .597 23.403 0 22.675 0z"/></svg>
+            </a>
+            <a href="#" style="color: var(--color-white); opacity: 0.7; transition: opacity var(--transition-fast), color var(--transition-fast); font-size: 1.2rem;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723 10.016 10.016 0 01-3.127 1.184 4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+            <a href="#" style="color: var(--color-white); opacity: 0.7; transition: opacity var(--transition-fast), color var(--transition-fast); font-size: 1.2rem;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="catalog.html">Equipment Catalog</a></li>
+            <li><a href="hseq.html">HSEQ Policy</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul class="footer-links" style="list-style: none;">
+            <li style="display: flex; gap: 0.8rem; margin-bottom: 1rem; color: rgba(255,255,255,0.7);">
+              <span style="color: var(--color-accent);">📍</span>
+              <p style="margin: 0; line-height: 1.4;">12 Oba Market Rd,<br>Benin City, Edo State, Nigeria</p>
+            </li>
+            <li style="display: flex; gap: 0.8rem; margin-bottom: 1rem; color: rgba(255,255,255,0.7);">
+              <span style="color: var(--color-accent);">📞</span>
+              <p style="margin: 0;"><a href="tel:+2348034081759">+234 803 408 1759</a></p>
+            </li>
+            <li style="display: flex; gap: 0.8rem; margin-bottom: 1rem; color: rgba(255,255,255,0.7);">
+              <span style="color: var(--color-accent);">✉️</span>
+              <p style="margin: 0;"><a href="mailto:info@primerigventures.com">info@primerigventures.com</a></p>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul class="footer-links">
+            <li><a href="/about.html">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="/about.html">Regulatory Compliance Documents</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Prime Rig Ventures Limited. All Rights Reserved &copy; 2026. | Certified by the Corporate Affairs Commission (July 14, 2025). Electronic Stamp Duty Verified.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script>
+    // Pre-fill form from catalog 'ref' URL parameter
+    document.addEventListener("DOMContentLoaded", () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const ref = urlParams.get('ref');
+      if (ref) {
+        document.getElementById('message').value = `Inquiry regarding specification: ${ref}\n\nPlease provide more details...`;
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Rig Ventures Limited | HSEQ</title>
+  <link rel="icon" type="image/png" href="public/images/primelogo.png">
+  <link rel="stylesheet" href="css/global.css">
+  <style>
+    /* Inner Page Hero */
+    .page-hero {
+      height: 50vh;
+      min-height: 400px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--color-white);
+      padding-top: 80px;
+      background-image: url('./public/images/hseqbanner.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(10, 25, 47, 0.7);
+    }
+
+    .page-hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .page-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    /* Content Sections */
+    .content-section {
+      padding: var(--spacing-xl) 0;
+    }
+
+    .hseq-premium-section {
+      padding: var(--spacing-xl) 0;
+      background-color: var(--color-bg-main);
+    }
+
+    .hseq-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      margin-bottom: 6rem;
+    }
+
+    .hseq-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .hseq-block.reverse .hseq-content {
+      order: 1;
+    }
+
+    .hseq-block.reverse .hseq-visual {
+      order: 2;
+    }
+
+    .hseq-visual {
+      height: 450px;
+      border-radius: var(--radius-lg);
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+      transition: transform var(--transition-normal);
+    }
+
+    .hseq-visual:hover {
+      transform: scale(1.02);
+    }
+
+    .hseq-glass-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      padding: 1.5rem 2.5rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      border: 1px solid rgba(255,255,255,0.4);
+    }
+
+    .hseq-block.reverse .hseq-glass-badge {
+      right: auto;
+      left: -20px;
+    }
+
+    .hseq-icon {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      display: inline-block;
+      padding: 1rem;
+      background: var(--gradient-primary);
+      border-radius: 50%;
+      box-shadow: 0 10px 20px rgba(10, 25, 47, 0.2);
+    }
+
+    .hseq-content h2 {
+      font-size: 2.5rem;
+      color: var(--color-primary);
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+
+    .hseq-content p {
+      font-size: 1.15rem;
+      color: var(--color-text-muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 992px) {
+      .hseq-block, .hseq-block.reverse {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .hseq-block.reverse .hseq-content { order: 2; }
+      .hseq-block.reverse .hseq-visual { order: 1; }
+      .hseq-visual { height: 300px; }
+      .hseq-glass-badge { bottom: -15px; right: 20px; padding: 1rem 1.5rem; font-size: 1.2rem; }
+      .hseq-block.reverse .hseq-glass-badge { left: 20px; right: auto; }
+    }
+
+    @media (max-width: 768px) {
+      .page-hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header class="global-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" style="display: flex; align-items: center;">
+        <img src="public/images/primelogo.png" alt="Prime Rig Ventures Logo" style="height: 50px; width: auto; max-width: 200px; object-fit: contain;">
+      </a>
+      <div class="mobile-toggle" id="mobileToggle">
+        <span></span><span></span><span></span>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">Who We Are</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="services.html" class="nav-link">Our Services</a>
+            <div class="mega-menu">
+              <div class="mega-column">
+                <h4 class="mega-title">Energy & Petroleum</h4>
+                <ul class="mega-links">
+                  <li><a href="services.html#upstream">Onshore & Offshore Exploration</a></li>
+                  <li><a href="services.html#refinery">Refinery Maintenance & Repairs</a></li>
+                  <li><a href="services.html#tools">Oil Field Tool Installation</a></li>
+                  <li><a href="services.html#marine">Marine Asset Leasing</a></li>
+                </ul>
+              </div>
+              <div class="mega-column">
+                <h4 class="mega-title">Downstream & Fuel</h4>
+                <ul class="mega-links">
+                  <li><a href="services.html#bulk">Bulk Petroleum Supply</a></li>
+                  <li><a href="services.html#biofuel">Bio-Fuel Distribution</a></li>
+                  <li><a href="services.html#retail">Retail Filling Stations</a></li>
+                  <li><a href="services.html#nnpc">NNPC Distribution Agent</a></li>
+                </ul>
+              </div>
+              <div class="mega-column">
+                <h4 class="mega-title">Telecom & Broadcast</h4>
+                <ul class="mega-links">
+                  <li><a href="services.html#turnkey">Turnkey Network Deployment</a></li>
+                  <li><a href="services.html#satellite">Satellite & Communication Systems</a></li>
+                  <li><a href="services.html#media">Media & Broadcast Engineering</a></li>
+                  <li><a href="services.html#hardware">Industrial Communication Hardware</a></li>
+                </ul>
+              </div>
+              <div class="mega-column">
+                <h4 class="mega-title">Global Procurement</h4>
+                <ul class="mega-links">
+                  <li><a href="services.html#import">Import-Export Logistics</a></li>
+                  <li><a href="services.html#manufacturer">Manufacturer Representation</a></li>
+                  <li><a href="services.html#merchant">General Merchant Services</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="catalog.html" class="nav-link">Equipment Catalog</a></li>
+          <li class="nav-item"><a href="hseq.html" class="nav-link" style="color: var(--color-accent);">HSEQ</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-item"><a href="quote.html" class="btn btn-primary">Make Enquiry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="page-hero">
+    <div class="container page-hero-content fade-up">
+      <h1>Safety First. Quality Always. Environment Protected.</h1>
+    </div>
+  </section>
+
+  <!-- HSEQ Premium Section -->
+  <section class="hseq-premium-section">
+    <div class="container">
+      
+      <!-- Occupational Health & Safety -->
+      <div class="hseq-block fade-up">
+        <div class="hseq-visual" style="background-image: url('./public/images/safety22.jpg');">
+          <div class="hseq-glass-badge">01. Safety</div>
+        </div>
+        <div class="hseq-content">
+          <div class="hseq-icon">🛡️</div>
+          <h2>Occupational Health & Safety</h2>
+          <p>We prioritize protecting our workforce and partners across all hazardous sites, including offshore oil vessels and high-altitude telecom tower installations.</p>
+          <p>Continuous risk assessment, rigorous safety drills, and absolute adherence to international safety standards are mandatory across every tier of our operations.</p>
+        </div>
+      </div>
+
+      <!-- Environmental Stewardship -->
+      <div class="hseq-block reverse fade-up">
+        <div class="hseq-visual" style="background-image: url('https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+          <div class="hseq-glass-badge">02. Environment</div>
+        </div>
+        <div class="hseq-content">
+          <div class="hseq-icon">🌱</div>
+          <h2>Environmental Stewardship</h2>
+          <p>In all our operations—from downstream fuel delivery to upstream drilling and refinery repairs—we deploy rigorous waste-mitigation strategies to safeguard local ecosystems.</p>
+          <p>We comply fully with Nigerian environmental regulations, actively pushing towards bio-fuels and renewable infrastructural alternatives where viable.</p>
+        </div>
+      </div>
+
+      <!-- Quality Assurance -->
+      <div class="hseq-block fade-up">
+        <div class="hseq-visual" style="background-image: url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+          <div class="hseq-glass-badge">03. Quality</div>
+        </div>
+        <div class="hseq-content">
+          <div class="hseq-icon">✅</div>
+          <h2>Quality Assurance & Asset Integrity</h2>
+          <p>We guarantee that all general merchandise, communication devices, and oil production tools imported or supplied by Prime Rig Ventures Limited pass rigid quality testing.</p>
+          <p>This commitment to excellence ensures structural durability, operational longevity, and maximized ROI for all our industrial partners and clients.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Certifications & Standards -->
+  <section class="content-section" style="background-color: var(--color-bg-alt);">
+    <div class="container fade-up">
+      <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+        <h2 style="font-size: 2.5rem; color: var(--color-primary);">Certifications & Standards</h2>
+        <p style="color: var(--color-text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">We adhere strictly to globally recognized standards to ensure the highest level of quality, safety, and environmental protection.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+        
+        <div style="background: var(--color-white); padding: 3rem 2rem; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-md); transition: transform var(--transition-normal), box-shadow var(--transition-normal); border-top: 4px solid var(--color-accent);" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='var(--shadow-lg)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)';">
+          <div style="font-size: 3rem; margin-bottom: 1.5rem;">🏆</div>
+          <h3 style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 1rem;">Quality Management System</h3>
+          <p style="color: var(--color-text-muted);">Committed to consistent quality and continuous improvement across all procurement and engineering processes.</p>
+        </div>
+
+        <div style="background: var(--color-white); padding: 3rem 2rem; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-md); transition: transform var(--transition-normal), box-shadow var(--transition-normal); border-top: 4px solid var(--color-accent);" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='var(--shadow-lg)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)';">
+          <div style="font-size: 3rem; margin-bottom: 1.5rem;">🌍</div>
+          <h3 style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 1rem;">Environmental Management</h3>
+          <p style="color: var(--color-text-muted);">Dedicated to minimizing our environmental footprint and promoting sustainable practices in every project.</p>
+        </div>
+
+        <div style="background: var(--color-white); padding: 3rem 2rem; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-md); transition: transform var(--transition-normal), box-shadow var(--transition-normal); border-top: 4px solid var(--color-accent);" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='var(--shadow-lg)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)';">
+          <div style="font-size: 3rem; margin-bottom: 1.5rem;">👷</div>
+          <h3 style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 1rem;">Occupational Health and Safety</h3>
+          <p style="color: var(--color-text-muted);">Ensuring a safe, hazard-free working environment for all our employees, contractors, and partners.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sustainability & Safety Programs -->
+  <section class="content-section" style="background-color: var(--color-white);">
+    <div class="container fade-up">
+      <div class="section-header" style="text-align: center; margin-bottom: 4rem;">
+        <h2 style="font-size: 2.5rem; color: var(--color-primary);">Sustainability & Safety Programs</h2>
+        <p style="color: var(--color-text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Pioneering eco-friendly initiatives and cultivating a proactive safety culture.</p>
+      </div>
+      
+      <div style="display: flex; flex-wrap: wrap; gap: 4rem; align-items: flex-start;">
+        <div style="flex: 1; min-width: 300px; background: var(--color-bg-alt); padding: 3rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); border-left: 5px solid var(--color-accent);">
+          <h3 style="font-size: 1.8rem; color: var(--color-primary); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.8rem;"><span style="color: var(--color-accent); font-size: 2rem;">🌿</span> Environmental Initiatives</h3>
+          <ul style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 1.5rem; padding-left: 2rem; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--color-accent); font-weight: bold; font-size: 1.2rem;">✓</span>
+              <strong style="color: var(--color-primary);">Carbon Footprint Reduction:</strong><br> <span style="color: var(--color-text-muted);">Transitioning our fleet and heavy machinery to lower-emission alternatives and bio-fuels where possible.</span>
+            </li>
+            <li style="margin-bottom: 1.5rem; padding-left: 2rem; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--color-accent); font-weight: bold; font-size: 1.2rem;">✓</span>
+              <strong style="color: var(--color-primary);">Waste Management Protocol:</strong><br> <span style="color: var(--color-text-muted);">Strict recycling and hazardous waste disposal mechanisms applied to all refinery and telecom sites.</span>
+            </li>
+            <li style="padding-left: 2rem; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--color-accent); font-weight: bold; font-size: 1.2rem;">✓</span>
+              <strong style="color: var(--color-primary);">Ecosystem Protection:</strong><br> <span style="color: var(--color-text-muted);">Conducting thorough environmental impact assessments prior to onshore and offshore exploration.</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div style="flex: 1; min-width: 300px; background: var(--color-bg-alt); padding: 3rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); border-left: 5px solid var(--color-accent);">
+          <h3 style="font-size: 1.8rem; color: var(--color-primary); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.8rem;"><span style="color: var(--color-accent); font-size: 2rem;">🦺</span> Proactive Safety Culture</h3>
+          <ul style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 1.5rem; padding-left: 2rem; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--color-accent); font-weight: bold; font-size: 1.2rem;">✓</span>
+              <strong style="color: var(--color-primary);">Zero Tolerance Policy:</strong><br> <span style="color: var(--color-text-muted);">Absolute strictness regarding safety gear and operational procedures on all industrial sites.</span>
+            </li>
+            <li style="margin-bottom: 1.5rem; padding-left: 2rem; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--color-accent); font-weight: bold; font-size: 1.2rem;">✓</span>
+              <strong style="color: var(--color-primary);">Continuous Safety Training:</strong><br> <span style="color: var(--color-text-muted);">Weekly safety drills and certification updates for all engineering and field staff.</span>
+            </li>
+            <li style="padding-left: 2rem; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--color-accent); font-weight: bold; font-size: 1.2rem;">✓</span>
+              <strong style="color: var(--color-primary);">Incident Reporting System:</strong><br> <span style="color: var(--color-text-muted);">A transparent, penalty-free reporting system to identify and neutralize hazards before they escalate.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inline CTA Section -->
+  <section class="cta-section cta-small" style="padding: 4rem 0; background-color: var(--color-primary); color: var(--color-white); text-align: left;">
+    <div class="container">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem;">
+        <div style="flex: 1; min-width: 300px;">
+          <h3 style="font-size: 2rem; color: var(--color-white); margin-bottom: 0.5rem;">What's Next?</h3>
+          <p style="font-size: 1.1rem; color: rgba(255,255,255,0.8);">Looking for the right infrastructure or procurement solution for your business?</p>
+        </div>
+        <div>
+          <a href="quote.html" class="btn btn-secondary" style="font-size: 1.1rem; padding: 1rem 2.5rem;">Make Enquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="global-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="public/images/primelogo.png" alt="Prime Rig Ventures Logo" style="height: 60px; width: auto; margin-bottom: 1rem; max-width: 250px; object-fit: contain;">
+          <p>Integrated Infrastructure Solutions driving growth across West Africa.</p>
+          <div class="social-links" style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+            <a href="#" style="color: var(--color-white); opacity: 0.7; transition: opacity var(--transition-fast), color var(--transition-fast); font-size: 1.2rem;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.325v21.351C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.597 1.323-1.324V1.325C24 .597 23.403 0 22.675 0z"/></svg>
+            </a>
+            <a href="#" style="color: var(--color-white); opacity: 0.7; transition: opacity var(--transition-fast), color var(--transition-fast); font-size: 1.2rem;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723 10.016 10.016 0 01-3.127 1.184 4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+            <a href="#" style="color: var(--color-white); opacity: 0.7; transition: opacity var(--transition-fast), color var(--transition-fast); font-size: 1.2rem;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="catalog.html">Equipment Catalog</a></li>
+            <li><a href="hseq.html">HSEQ Policy</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul class="footer-links" style="list-style: none;">
+            <li style="display: flex; gap: 0.8rem; margin-bottom: 1rem; color: rgba(255,255,255,0.7);">
+              <span style="color: var(--color-accent);">📍</span>
+              <p style="margin: 0; line-height: 1.4;">12 Oba Market Rd,<br>Benin City, Edo State, Nigeria</p>
+            </li>
+            <li style="display: flex; gap: 0.8rem; margin-bottom: 1rem; color: rgba(255,255,255,0.7);">
+              <span style="color: var(--color-accent);">📞</span>
+              <p style="margin: 0;"><a href="tel:+2348034081759">+234 803 408 1759</a></p>
+            </li>
+            <li style="display: flex; gap: 0.8rem; margin-bottom: 1rem; color: rgba(255,255,255,0.7);">
+              <span style="color: var(--color-accent);">✉️</span>
+              <p style="margin: 0;"><a href="mailto:info@primerigventures.com">info@primerigventures.com</a></p>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul class="footer-links">
+            <li><a href="/about.html">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="/about.html">Regulatory Compliance Documents</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Prime Rig Ventures Limited. All Rights Reserved &copy; 2026. | Certified by the Corporate Affairs Commission (July 14, 2025). Electronic Stamp Duty Verified.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
