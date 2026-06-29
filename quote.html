@@ -287,31 +287,31 @@
           <h2>Enquiry Form</h2>
           <p>Submit your enquiry or request technical specifications.</p>
           
-          <form onsubmit="event.preventDefault(); alert('RFQ Submitted Successfully!');">
+          <form action="https://formsubmit.co/info@primerigventures.com" method="POST" enctype="multipart/form-data">
             <div class="form-group">
               <label for="fullName">Full Name</label>
-              <input type="text" id="fullName" class="form-control" required placeholder="John Doe">
+              <input type="text" id="fullName" name="fullName" class="form-control" required placeholder="John Doe">
             </div>
 
             <div class="form-group">
               <label for="companyName">Company Name</label>
-              <input type="text" id="companyName" class="form-control" required placeholder="XYZ Corporation">
+              <input type="text" id="companyName" name="companyName" class="form-control" required placeholder="XYZ Corporation">
             </div>
 
             <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
               <div>
                 <label for="email">Email Address</label>
-                <input type="email" id="email" class="form-control" required placeholder="john@xyz.com">
+                <input type="email" id="email" name="email" class="form-control" required placeholder="john@xyz.com">
               </div>
               <div>
                 <label for="phone">Phone Number</label>
-                <input type="tel" id="phone" class="form-control" required placeholder="+234...">
+                <input type="tel" id="phone" name="phone" class="form-control" required placeholder="+234...">
               </div>
             </div>
 
             <div class="form-group">
               <label for="department">Department / Service Area</label>
-              <select id="department" class="form-control" required>
+              <select id="department" name="department" class="form-control" required>
                 <option value="">[ Select Department... ]</option>
                 <option value="oilfield">Oilfield Engineering & Refinery Repairs</option>
                 <option value="petroleum">Bulk Petroleum Procurement & Filling Stations</option>
@@ -322,12 +322,12 @@
 
             <div class="form-group">
               <label for="message">Project Description / Specifications</label>
-              <textarea id="message" class="form-control" required placeholder="Describe your project or required equipment specifications..."></textarea>
+              <textarea id="message" name="message" class="form-control" required placeholder="Describe your project or required equipment specifications..."></textarea>
             </div>
 
             <div class="file-upload" onclick="document.getElementById('fileInput').click()">
               <p>Drag & Drop Your RFQ/Technical Document (PDF, Word) here or <strong>Browse</strong></p>
-              <input type="file" id="fileInput" style="display: none;" accept=".pdf,.doc,.docx">
+              <input type="file" id="fileInput" name="attachment" style="display: none;" accept=".pdf,.doc,.docx">
             </div>
 
             <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enquiry</button>
