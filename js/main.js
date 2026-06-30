@@ -23,3 +23,22 @@ dropdownItems.forEach(item => {
     }
   });
 });
+
+// Display uploaded file name
+const fileInput = document.getElementById('fileInput');
+if (fileInput) {
+  fileInput.addEventListener('change', function() {
+    const fileUploadDiv = this.closest('.file-upload');
+    const textElement = fileUploadDiv.querySelector('p');
+    
+    if (this.files && this.files.length > 0) {
+      textElement.innerHTML = `<strong>Selected file:</strong> ${this.files[0].name}`;
+      fileUploadDiv.style.borderColor = 'var(--color-secondary)';
+      fileUploadDiv.style.color = 'var(--color-primary)';
+    } else {
+      textElement.innerHTML = `Drag & Drop Your RFQ/Technical Document (PDF, Word) here or <strong>Browse</strong>`;
+      fileUploadDiv.style.borderColor = '';
+      fileUploadDiv.style.color = '';
+    }
+  });
+}

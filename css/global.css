@@ -358,7 +358,7 @@ img, video {
   }
   .main-nav {
     position: absolute;
-    top: 80px;
+    top: 100%;
     left: 0;
     width: 100%;
     background: rgba(10, 25, 47, 0.98);
@@ -367,6 +367,8 @@ img, video {
     box-shadow: 0 20px 40px rgba(0,0,0,0.5);
     clip-path: polygon(0 0, 100% 0, 100% 0, 0 0); /* Hidden by default with clip-path for smooth reveal */
     visibility: hidden;
+    max-height: 80vh;
+    overflow-y: auto;
   }
   .main-nav.active {
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
@@ -412,60 +414,73 @@ img, video {
 
 /* Top Bar (Contact & Registration Banner) */
 .top-bar {
-  display: none;
+  display: block;
+  background-color: var(--color-primary-light);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.75rem;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 5px 0;
+  font-weight: 400;
+}
+
+.top-bar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+.top-bar-left {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-link {
+  color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color var(--transition-fast);
+  text-decoration: none;
+}
+
+.top-bar-link:hover {
+  color: var(--color-accent);
+}
+
+.top-bar-icon {
+  color: var(--color-accent);
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.rc-number {
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 500;
 }
 
 @media (min-width: 993px) {
   .top-bar {
-    display: block;
-    background-color: var(--color-primary-light);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     font-size: 0.85rem;
-    line-height: 20px;
-    color: rgba(255, 255, 255, 0.8);
     padding: 8px 0; /* 8px top/bottom -> total height = 20px + 16px = 36px */
-    font-weight: 400;
   }
 
   .top-bar-container {
-    display: flex;
+    flex-direction: row;
     justify-content: space-between;
-    align-items: center;
   }
 
   .top-bar-left {
-    display: flex;
-    align-items: center;
     gap: 2rem;
-  }
-
-  .top-bar-right {
-    display: flex;
-    align-items: center;
-  }
-
-  .top-bar-link {
-    color: rgba(255, 255, 255, 0.8);
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    transition: color var(--transition-fast);
-    text-decoration: none;
-  }
-
-  .top-bar-link:hover {
-    color: var(--color-accent);
-  }
-
-  .top-bar-icon {
-    color: var(--color-accent);
-    display: inline-block;
-    vertical-align: middle;
-  }
-
-  .rc-number {
-    color: rgba(255, 255, 255, 0.6);
-    font-weight: 500;
   }
 
   /* Offset layout adjust for fixed header with top bar */
@@ -479,3 +494,27 @@ img, video {
   }
 }
 
+@media (max-width: 992px) {
+  /* Ensure header takes up space on mobile now that top bar is visible */
+  .slide-content,
+  .page-hero {
+    padding-top: 130px !important; 
+  }
+  
+  .catalog-header {
+    padding-top: 170px !important; 
+  }
+  
+  .top-bar-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .slide-content h1 { font-size: 2rem; }
+  .slide-content p { font-size: 1rem; }
+  .carousel-controls { bottom: 20px; }
+}

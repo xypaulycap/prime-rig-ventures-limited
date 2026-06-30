@@ -81,7 +81,7 @@ function renderProducts(filteredProducts) {
     // Format price if available
     let priceText = 'Price on Request';
     if (product.price) {
-        priceText = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(product.price);
+        priceText = new Intl.NumberFormat('en-NG', { style: 'currency', currency: 'NGN' }).format(product.price);
     }
     
     const category = (product.categories && product.categories.name) ? product.categories.name : 'Equipment';
